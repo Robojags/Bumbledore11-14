@@ -63,9 +63,9 @@ import com.qualcomm.robotcore.util.ElapsedTime;
  * Remove or comment out the @Disabled line to add this OpMode to the Driver Station OpMode list
  */
 
-@TeleOp(name="novMeetRobotCode", group="Linear OpMode")
+@TeleOp(name="basicMovementTemplate", group="Linear OpMode")
 
-public class novMeetRobotCode extends LinearOpMode {
+public class basicMovementTemplate extends LinearOpMode {
 
     // Declare OpMode members for each of the 4 motors.
     //private boolean servo_toggle = false;
